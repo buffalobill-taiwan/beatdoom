@@ -98,4 +98,11 @@ const answers = [
       'f66557d785a35478a0844bbfd21b44f939853c6a947e9245bcfdaac40e204c34',
     ],
   },
+  {
+    code: 'B8_10',
+    hashes: [
+      'bee815ebebac3ff355fe8e7a22c0fe991839b88265ad2581cd647d2b81bb74d2',
+      '51377006ca637bbc6c1684be95eecaea33b6397b1fe5a25bc022a453daf3020d',
+    ],
+  },
 ];
