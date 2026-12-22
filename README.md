@@ -1,11 +1,10 @@
 # Beat Doctor Doom
 
-Play on GitHub Pages at <https://buffalobill-taiwan.github.io/beatdoom/>.
-
 Beat Doctor Doom is a Magic: The Gathering Three Card Blind (3CB) puzzle.
 Build a deck with Black Lotus, City of Traitors, and a third card of your choice.
 Your deck must beat Black Lotus, Lotus Petal, and Doctor Doom, Unrivaled
 both on the play and on the draw for a 6–0 (WW) result.
+[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatdoom/)
 
 ## How to play
 
