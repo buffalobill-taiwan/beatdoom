@@ -65,12 +65,4 @@ const answers = [
       'bb95390ad3a8e205dae8e6d1ec49bad68a64739a68fdd891ee8008809522a1f7',
     ],
   },
-  {
-    code: 'W5_2_3_10',
-    hashes: [
-      '726b3aa04dbd50ae16af7dcccb55f1a514775718c4b05407178e467081a2c9e4',
-      '32471e0287c9e1e7540cb061c562a2793713c24547b3d51635927f78eeb031e7',
-      'a91e0505749476a523e01d96c18840222d7f8f76c539d3f7fbc4fde5373bb51d',
-    ],
-  },
 ];
