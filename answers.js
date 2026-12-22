@@ -81,4 +81,12 @@ const answers = [
       '756409201f6e287f06c248dc0034bf861282a1197f881e4633d3f0f526b3ad38',
     ],
   },
+  {
+    code: 'U7_6_6',
+    hashes: [
+      'aaf61e6941155a53869af343605d6ce7f6e435479d687bf9674865d0f27133e4',
+      '031fb1d301ba44ada66cf9472bdbbd3ad3e7300a2441fc95a3dadad1fe5f956b',
+      'fa1eaf88b551348d4eded2e367ad03add881eaec30cbfd46d0cf030ca36dd588',
+    ],
+  },
 ];
