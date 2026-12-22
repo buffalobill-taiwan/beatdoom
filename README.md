@@ -1,10 +1,10 @@
-# Beat Darksteel Angel
+# Beat Doctor Doom
 
-Beat Darksteel Angel is a Magic: The Gathering Three Card Blind (3CB) puzzle.
-Build a deck with Black Lotus, Lotus Petal, and a third card of your choice.
-Your deck must beat Black Lotus, Show and Tell, and Darksteel Angel
+Beat Doctor Doom is a Magic: The Gathering Three Card Blind (3CB) puzzle.
+Build a deck with Black Lotus, City of Traitors, and a third card of your choice.
+Your deck must beat Black Lotus, Lotus Petal, and Doctor Doom, Unrivaled
 both on the play and on the draw for a 6–0 (WW) result.
-[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatangel/)
+[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatdoom/)
 
 ## How to play
 

@@ -1,21 +1,9 @@
 const colorOrder = 'CWUBRGZAL';
-const storageKey = 'beatangel:solved:v1';
-const starterAnswerIds = [
-  'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
-  '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff', // Jace, Wielder of Mysteries
-];
-
+const storageKey = 'beatdoom:solved:v1';
 answers.sort((first, second) =>
   colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]) ||
   first.code.slice(1).localeCompare(second.code.slice(1), 'en', { numeric: true }),
 );
-
-const angelGuesses = new Set(['laboratory maniac', 'jace, wielder of mysteries']);
-const angelDialog = document.querySelector('#angel-dialog');
-const angelImage = angelDialog.querySelector('img');
-const angelSpeech = document.querySelector('#angel-speech');
-const angelSpeechText = document.querySelector('#angel-speech-text');
-angelDialog.addEventListener('cancel', (event) => event.preventDefault());
 
 const form = document.querySelector('#guess-form');
 const guess = document.querySelector('#guess');
@@ -281,27 +269,6 @@ function revealAnswer(entry, answerName, reposition) {
   entry.revealFrame = requestAnimationFrame(waitForScroll);
 }
 
-async function playAngel() {
-  try {
-    await angelImage.decode();
-  } catch {
-    return;
-  }
-
-  angelDialog.showModal();
-  try {
-    await new Promise((resolve) => setTimeout(resolve, 500));
-    for (let count = 1; count <= 3; count += 1) {
-      angelSpeechText.textContent = 'No!'.repeat(count);
-      angelSpeech.hidden = false;
-      await new Promise((resolve) => setTimeout(resolve, 500));
-    }
-  } finally {
-    angelSpeech.hidden = true;
-    angelDialog.close();
-  }
-}
-
 function normalizeCardName(name) {
   return name.normalize('NFKC').trim().toLowerCase();
 }
@@ -321,8 +288,6 @@ if (answers.length > 0) {
   updateProgress();
   if (solved.size === answers.length) {
     feedback.textContent = 'You found every answer!';
-  } else if (starterAnswerIds.every((id) => solved.has(id))) {
-    feedback.textContent = 'Input the Cardname';
   }
 }
 
@@ -405,7 +370,7 @@ downloadProgress.addEventListener('click', () => {
     if (url === 'data:,') throw new Error('Empty PNG');
     const link = document.createElement('a');
     link.href = url;
-    link.download = 'beatangel-progress.png';
+    link.download = 'beatdoom-progress.png';
     link.click();
     shareImageError.hidden = true;
   } catch {
@@ -462,14 +427,6 @@ form.addEventListener('submit', async (event) => {
   guess.readOnly = true;
   resetProgress.disabled = true;
   try {
-    if (angelGuesses.has(normalizeCardName(name))) {
-      await playAngel();
-      feedback.textContent = 'That card is not an answer.';
-      guess.focus();
-      guess.select();
-      return;
-    }
-
     if (!globalThis.crypto?.subtle) {
       feedback.textContent = 'Open the game over HTTPS to check your answer.';
       return;

@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --page-background: hsl(140, 8.82%, 13.33%);
+  --page-background: hsl(200, 8.82%, 13.33%);
   --surface: #202633;
   --text: #e5e9f0;
   --muted-text: #b9c3d5;
@@ -23,7 +23,7 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: url("./img/angel.jpg") center 10% / cover no-repeat;
+  background: url("./img/doom.jpg") center 10% / cover no-repeat;
   opacity: 0.07;
 }
 
@@ -64,17 +64,14 @@ a {
 }
 
 .info-page figure {
+  max-width: 681px;
   margin: 1rem 0;
 }
 
-.info-page img {
+.info-page figure img {
   display: block;
-  max-inline-size: 100%;
-  block-size: auto;
-}
-
-.info-page figcaption {
-  margin-block-start: 0.5rem;
+  width: 100%;
+  height: auto;
 }
 
 button {
@@ -117,77 +114,6 @@ button:enabled:hover {
 #progress {
   margin: 0 0 0.5rem;
   color: var(--muted-text);
-}
-
-html:has(#angel-dialog[open]) {
-  overflow: hidden;
-}
-
-#angel-dialog {
-  width: min(24rem, calc(100vw - 2rem), calc((100dvh - 2rem) * 480 / 669));
-  max-width: none;
-  max-height: none;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: visible;
-  container-type: inline-size;
-}
-
-#angel-dialog img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-#angel-dialog::backdrop {
-  background: #000a;
-}
-
-#angel-speech {
-  position: absolute;
-  bottom: 81%;
-  left: 57%;
-  padding: 2cqi;
-  border: 2px solid #111;
-  border-radius: 24%;
-  background: white;
-  color: #111;
-  font: italic 800 4.5cqi/1.2 system-ui, sans-serif;
-  white-space: nowrap;
-}
-
-#angel-speech:not([hidden]) {
-  display: inline-grid;
-  text-align: left;
-}
-
-#angel-speech > span {
-  grid-area: 1 / 1;
-}
-
-#angel-speech > [aria-hidden] {
-  visibility: hidden;
-}
-
-#angel-speech::before,
-#angel-speech::after {
-  content: "";
-  position: absolute;
-  top: calc(100% - 3px);
-  left: -5cqi;
-  width: 62%;
-  height: 6cqi;
-}
-
-#angel-speech::before {
-  background: #111;
-  clip-path: polygon(62% 0, 100% 0, 0 100%);
-}
-
-#angel-speech::after {
-  background: white;
-  clip-path: polygon(64% 0, 95% 0, 13% 80%);
 }
 
 #share-dialog {
