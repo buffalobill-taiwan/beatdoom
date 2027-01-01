@@ -1,0 +1,13 @@
+:root {
+  --page-background: hsl(200, 8.82%, 13.33%);
+  --quiz-background-image: url("./img/doom.jpg");
+}
+
+.info-page figure {
+  max-width: 681px;
+}
+
+.info-page figure img {
+  width: 100%;
+  height: auto;
+}
